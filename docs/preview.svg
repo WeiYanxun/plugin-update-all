@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- background -->
+  <rect width="640" height="300" fill="none"/>
+  <!-- top bar: plugin manager title row -->
+  <rect x="24" y="24" width="592" height="40" rx="6" fill="none" stroke="#666" stroke-width="1.5"/>
+  <rect x="36" y="36" width="120" height="16" rx="3" fill="#888"/>
+  <!-- Add plugin button -->
+  <rect x="480" y="36" width="96" height="16" rx="3" fill="#2f6fdd"/>
+  <!-- dropdown menu under Add plugin -->
+  <rect x="420" y="72" width="220" height="96" rx="6" fill="none" stroke="#666" stroke-width="1.5"/>
+  <!-- menu item: update all -->
+  <rect x="436" y="88" width="188" height="28" rx="4" fill="#2f6fdd"/>
+  <!-- progress overlay bottom-right -->
+  <rect x="420" y="200" width="220" height="76" rx="6" fill="none" stroke="#666" stroke-width="1.5"/>
+  <rect x="436" y="216" width="160" height="12" rx="2" fill="#888"/>
+  <rect x="436" y="240" width="160" height="12" rx="2" fill="#888"/>
+  <!-- plugin rows on left -->
+  <rect x="24" y="72" width="360" height="40" rx="6" fill="none" stroke="#666" stroke-width="1.5"/>
+  <rect x="36" y="84" width="96" height="16" rx="3" fill="#888"/>
+  <rect x="24" y="120" width="360" height="40" rx="6" fill="none" stroke="#666" stroke-width="1.5"/>
+  <rect x="36" y="132" width="96" height="16" rx="3" fill="#888"/>
+  <rect x="24" y="168" width="360" height="40" rx="6" fill="none" stroke="#666" stroke-width="1.5"/>
+  <rect x="36" y="180" width="96" height="16" rx="3" fill="#888"/>
+</svg>

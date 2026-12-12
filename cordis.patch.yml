@@ -1,0 +1,4 @@
+- insert:
+    - id: plugin-update-all
+      name: '@weipc2026/plugin-update-all'
+      config: {}

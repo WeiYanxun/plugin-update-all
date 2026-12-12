@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Update all plugins",
+    "description": "Adds a one-click item to the plugin manager's Add-plugin menu that checks every installed registry-sourced plugin for a newer version, lists the candidates, and updates them one by one. Only plugins that came from an npm registry are updated; Git-installed plugins still use the plugin page's own update entry. Each step has a timeout and is isolated, so one failure does not block the rest.",
+    "detail": "docs/DETAIL.md"
+  }
+}
