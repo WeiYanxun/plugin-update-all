@@ -87,7 +87,7 @@ window.__ModuleLoader__.load({
       if (state.phase === 'running') return
       setState({ phase: 'running', items: [], message: t('checking') })
       try {
-        const answer = await withTimeout(remote.listBundles(), CHECK_TIMEOUT, 'listBundles')
+        const answer = await withTimeout(remote.listBundles({}), CHECK_TIMEOUT, 'listBundles')
         if (!answer || answer.ok !== true) {
           setState({ phase: 'done', message: t('errLoad') })
           return
